@@ -6,16 +6,9 @@
 <h3>I build $\color{#3fb950}\textsf{\textbf{agentic AI}}$ systems — then try to $\color{#3fb950}\textsf{\textbf{break}}$ them.</h3>
 
 <p>
-  <a href="https://github.com/PrathaMesh3056/AgentScan-Website">
-    <img src="https://img.shields.io/badge/AgentScan-Early_Access-2ea043?style=flat-square&labelColor=0d1117" alt="AgentScan Early Access" />
-  </a>
-  <a href="https://www.linkedin.com/in/prathameshpatildev">
-    <img src="https://img.shields.io/badge/LinkedIn-prathameshpatildev-21262d?style=flat-square&labelColor=0d1117" alt="LinkedIn" />
-  </a>
-  <a href="mailto:prathameshpatil300804@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-21262d?style=flat-square&labelColor=0d1117&logo=gmail&logoColor=3fb950" alt="Email Prathamesh Patil" />
-  </a>
-  <img src="https://img.shields.io/badge/Focus-Agentic_AI_%26_LLM_Security-2ea043?style=flat-square&labelColor=0d1117" alt="Focus: Agentic AI and LLM Security" />
+  <a href="https://github.com/PrathaMesh3056/AgentScan-Website"><img src="https://img.shields.io/badge/AgentScan-Early_Access-238636?style=flat-square&labelColor=161b22" alt="AgentScan Early Access" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/prathameshpatildev"><img src="https://img.shields.io/badge/LinkedIn-prathameshpatildev-21262d?style=flat-square&labelColor=161b22" alt="LinkedIn" /></a>&nbsp;
+  <a href="mailto:prathameshpatil300804@gmail.com"><img src="https://img.shields.io/badge/Email-prathameshpatil300804@gmail.com-21262d?style=flat-square&labelColor=161b22" alt="Email Prathamesh Patil" /></a>
 </p>
 
 <picture>
