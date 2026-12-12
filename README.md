@@ -3,19 +3,19 @@
   <img src="assets/banner-light.png" width="100%" alt="Prathamesh Patil — AI Systems and LLM Security Engineer">
 </picture>
 
-<h3>I build $\color{#2ea043}\textsf{\textbf{agentic AI}}$ systems — then try to $\color{#2ea043}\textsf{\textbf{break}}$ them.</h3>
+<h3>I build $\color{#3fb950}\textsf{\textbf{agentic AI}}$ systems — then try to $\color{#3fb950}\textsf{\textbf{break}}$ them.</h3>
 
 <p>
   <a href="https://github.com/PrathaMesh3056/AgentScan-Website">
     <img src="https://img.shields.io/badge/AgentScan-Early_Access-2ea043?style=flat-square&labelColor=0d1117" alt="AgentScan Early Access" />
   </a>
   <a href="https://www.linkedin.com/in/prathameshpatildev">
-    <img src="https://img.shields.io/badge/LinkedIn-prathameshpatildev-0d1117?style=flat-square&logo=linkedin&logoColor=2ea043" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-prathameshpatildev-21262d?style=flat-square&labelColor=0d1117" alt="LinkedIn" />
   </a>
   <a href="mailto:prathameshpatil300804@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-0d1117?style=flat-square&logo=gmail&logoColor=2ea043" alt="Email Prathamesh Patil" />
+    <img src="https://img.shields.io/badge/Email-Contact-21262d?style=flat-square&labelColor=0d1117&logo=gmail&logoColor=3fb950" alt="Email Prathamesh Patil" />
   </a>
-  <img src="https://img.shields.io/badge/Focus-Agentic_AI_%26_LLM_Security-0d1117?style=flat-square&labelColor=0d1117&color=2ea043" alt="Focus: Agentic AI and LLM Security" />
+  <img src="https://img.shields.io/badge/Focus-Agentic_AI_%26_LLM_Security-2ea043?style=flat-square&labelColor=0d1117" alt="Focus: Agentic AI and LLM Security" />
 </p>
 
 <picture>
@@ -23,15 +23,16 @@
   <img src="assets/neofetch-light.png" width="100%" alt="Neofetch profile card for Prathamesh Patil: AI Engineer and LLM Security Researcher based in Mumbai, India, focusing on agentic AI, RLHF, and AgentScan">
 </picture>
 
----
-
 ## Flagship & Selected Projects
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/agentscan-logo-dark.svg">
-  <img src="assets/agentscan-logo.svg" width="22" height="22" alt="AgentScan logo" align="absmiddle">
-</picture> **AgentScan** — Red-teaming platform for AI agents mapped to the OWASP LLM Top 10. Maps an agent's attack surface, fires prompt-injection and MCP exploits, and outputs reproducible SARIF evidence.  
-→ [Website](https://github.com/PrathaMesh3056/AgentScan-Website) · [Repository](https://github.com/PrathaMesh3056/AgentScan)
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/agentscan-logo-dark.svg">
+    <img src="assets/agentscan-logo.svg" width="22" height="22" alt="AgentScan logo" align="absmiddle">
+  </picture>
+  &nbsp;<strong>AgentScan</strong> — Red-teaming platform for AI agents mapped to the OWASP LLM Top 10. Maps an agent's attack surface, fires prompt-injection and MCP exploits, and outputs reproducible SARIF evidence.<br>
+  → <a href="https://github.com/PrathaMesh3056/AgentScan-Website">Website</a> · <a href="https://github.com/PrathaMesh3056/AgentScan">Repository</a>
+</p>
 
 ```text
 # prathamesh@github:~$ tree ~/projects/AgentScan
@@ -49,8 +50,6 @@ AgentScan/
 | **Authorization** *(private)* | Access control and permission-boundary tooling for software and agent workflows | `Python` `Security` |
 | [**The-Vocal-Portfolio**](https://github.com/PrathaMesh3056/The-Vocal-Portfolio) | Voice-directed interactive developer portfolio | `JavaScript` |
 | [**NewZ**](https://github.com/PrathaMesh3056/NewZ) | AI-powered news aggregation and summarization app | `JavaScript` `LLMs` |
-
----
 
 ## Experience
 
@@ -74,8 +73,6 @@ nginx -t && systemctl reload nginx
 # → shipped production React + FastAPI behind Nginx with less manual overhead
 ```
 
----
-
 ## Stack
 
 ```toml
@@ -90,8 +87,6 @@ backend   = ["FastAPI", "PostgreSQL", "Redis", "Nginx"]
 frontend  = ["React", "Vite"]
 devops    = ["Docker", "GitHub Actions", "pytest", "YAML"]
 ```
-
----
 
 ## Interactive Shell
 
