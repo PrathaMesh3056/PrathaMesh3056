@@ -3,7 +3,6 @@
   <img src="assets/banner-light.png" width="100%" alt="Prathamesh Patil — AI Systems and LLM Security Engineer">
 </picture>
 
-<h3>I build $\color{#3fb950}\textsf{\textbf{agentic AI}}$ systems — then try to $\color{#3fb950}\textsf{\textbf{break}}$ them.</h3>
 
 <p>
   <a href="https://github.com/PrathaMesh3056/AgentScan-Website"><img src="https://img.shields.io/badge/AgentScan-Early_Access-238636?style=flat-square&labelColor=161b22" alt="AgentScan Early Access" /></a>&nbsp;
